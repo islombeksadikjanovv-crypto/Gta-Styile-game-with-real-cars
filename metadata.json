@@ -1,0 +1,6 @@
+{
+  "name": "Sunset Horizon: Open World Racing",
+  "description": "An expansive 3D open-world driving and racing game combining a Miami Vice sunset coast with a living Central Asian city, featuring 25 unique custom vehicles, dynamic traffic lights and pedestrians, career mode, interactive garage, police chases, and real-time GPS navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,98 @@
+{
+  "models": {
+    "ferrari-458": {
+      "url": "/models/ferrari-458.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["Body_Color"],
+      "preserveAuthorTexture": false
+    },
+    "nissan-skyline-r34": {
+      "url": "/models/nissan-skyline-r34.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["paint-0"],
+      "preserveAuthorTexture": false
+    },
+    "nissan-silvia-s15": {
+      "url": "/models/nissan-silvia-s15.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["paint-0"],
+      "preserveAuthorTexture": true
+    },
+    "porsche-911-turbo-930": {
+      "url": "/models/porsche-911-turbo-930.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["paint-0"],
+      "preserveAuthorTexture": false
+    },
+    "porsche-911-carrera-4s": {
+      "url": "/models/porsche-911-carrera-4s.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["paint-0"],
+      "preserveAuthorTexture": false
+    },
+    "lamborghini-centenario": {
+      "url": "/models/lamborghini-centenario.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["paint-0"],
+      "preserveAuthorTexture": false
+    },
+    "lamborghini-terzo": {
+      "url": "/models/lamborghini-terzo.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["paint-0"],
+      "preserveAuthorTexture": false,
+      "hideNodes": [
+        "detach_anim04_LOD_tiled_carbon_LOD16_9",
+        "detach_03_5_details_orange_accents_LOD2_10"
+      ]
+    },
+    "aston-martin-db11": {
+      "url": "/models/aston-martin-db11.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["amdb11"],
+      "preserveAuthorTexture": false
+    },
+    "bmw-i8": {
+      "url": "/models/bmw-i8.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["bBMW_i8Elite_2017Coloured_Material1"],
+      "preserveAuthorTexture": true
+    },
+    "bugatti-chiron": {
+      "url": "/models/bugatti-chiron.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["Meshpart128Mtl"],
+      "preserveAuthorTexture": false
+    },
+    "ford-mustang": {
+      "url": "/models/ford-mustang.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["carpaint"],
+      "preserveAuthorTexture": false
+    },
+    "honda-nsx": {
+      "url": "/models/honda-nsx.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["Material.003"],
+      "preserveAuthorTexture": false
+    },
+    "lamborghini-revuelto": {
+      "url": "/models/lamborghini-revuelto.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["Body"],
+      "preserveAuthorTexture": false
+    },
+    "mclaren-570s": {
+      "url": "/models/mclaren-570s.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["carpaint"],
+      "preserveAuthorTexture": false
+    },
+    "toyota-supra-mk4": {
+      "url": "/models/toyota-supra-mk4.glb",
+      "flipForward": true,
+      "paintMaterialNames": ["esta80"],
+      "preserveAuthorTexture": false
+    }
+  }
+}
